@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" >
+    <title>WeatherApplication</title>
+    <script src="weatherapplication.js" defer></script>
+    <link rel="stylesheet" href="weatherapplication.css">
+</head>
+<body>
+    <h1 id="weather_heading">Current Weather Reports</h1>
+    <div id="weather_report_container">
+        <div id="search_input_container">
+            <input type="text" name="" id="search_inputbox" placeholder="Search City">
+            <span id="search_icon_container">
+                <i class="fa-solid fa-magnifying-glass" id="search_icon"></i>
+            </span>
+        </div>
+        <div id="location_container">
+            <span id="location_icon_container">
+                <i class="fa-solid fa-location-dot" id="location_icon"></i>
+            </span>
+            <h1 id="location_heading"></h1>
+        </div>
+        <div id="image_weather_condition_container">
+            <span id="image_container">
+                <img src="/asserts/images/weatherSunny.png" alt="sun image" id="image_block">
+            </span>
+            <h1 id="weather_condition_state"></h1>
+            <span id="weather_degree_celecious">
+                <h1 id="number_container" class="weather_data"></h1>
+                <span id="symbals_container" class="weather_data"><sup>o</sup>c</span>
+            </span>
+        </div>
+        <div id="humidity_wind_container">
+            <div class="humidity_wind_containers" id="humidity_container">
+                <i class="fa-solid fa-droplet" id="droplet_icon"></i>
+                <h1 id="humidity_heading">Humidity</h1>
+                <h1 id="humidity_value_heading"></h1>
+            </div>
+            <div class="humidity_wind_containers" id="wind_container">
+                <i class="fa-solid fa-wind" id="wind_icon"></i>
+                <h1 id="wind_heading">WindStatus</h1>
+                <h1 id="wind_value_heading"></h1>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
